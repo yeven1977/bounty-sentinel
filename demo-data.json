@@ -1,0 +1,83 @@
+{
+  "source": "PUBLIC GITHUB \u2014 reproduced on Fly Sprite, 29 Dec 2026",
+  "checked": 8,
+  "changed": 8,
+  "candidates": [],
+  "screened_out": [
+    {
+      "title": "[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 \u2014 [bounty-watch] policy-blocked",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618",
+      "usd": 2665.98,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 \u2014 [bounty] lsp-hover-signatures",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630",
+      "usd": 300.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue",
+        "comment review incomplete"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 \u2014 [bounty] benchmark-ingest",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628",
+      "usd": 250.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue",
+        "comment review incomplete"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3242 \u2014 [bounty] benchmark-ingest",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4623",
+      "usd": 250.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 \u2014 [BOUNTY\u63d0\u6848]PR\u6807\u9898\u6307\u5357\u7b80\u4f53\u4e2d\u6587\u7248($50)",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619",
+      "usd": 200.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $110] titantf/titan#4838 \u2014 Contract designer: \"Untitled bounty\", and the",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624",
+      "usd": 110.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 \u2014 [$50 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
+      "usd": 100.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    },
+    {
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 \u2014 [$80 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627",
+      "usd": 100.0,
+      "status": "REVIEW",
+      "reasons": [
+        "possible mirror/aggregated listing; inspect original issue"
+      ]
+    }
+  ],
+  "cost_guard": "PASS: read-only Fly Machines connector confirmed no other apps in dedicated org (verified on Sprite, 29 Dec 2026)"
+}
